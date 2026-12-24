@@ -1,0 +1,34 @@
+# Python bytecode and tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments and local settings
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.so
+
+# Local datasets, checkpoints, and experiment outputs
+/data/
+/weights/
+/outputs/
+/logs/
+/wandb/
+*.pth
+*.pt
+*.log
+
+# macOS metadata
+.DS_Store
+._*
